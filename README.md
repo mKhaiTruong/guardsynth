@@ -15,7 +15,8 @@ Each batch has positives (unsafe), hard negatives (sensitive but fine) and easy 
 - Need something from the other zone, or see the other side stuck? Open an issue. Don't edit their files directly.
 - Changing `core/schema.py` affects both sides: agree in an issue first.
 
-`.github/CODEOWNERS` holds the same map for GitHub. Change both together.
+Using an AI assistant? It gets these rules from [AGENTS.md](AGENTS.md) (Claude Code through `CLAUDE.md`).
+The same map is in `.github/CODEOWNERS`; a test fails when the three disagree.
 
 ## Working on it
 

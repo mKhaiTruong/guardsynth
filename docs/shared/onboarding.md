@@ -10,7 +10,7 @@ GitHub never lets authors approve their own pull request, so the approval always
 gh api -X PUT repos/mKhaiTruong/guardsynth/collaborators/TEAMMATE
 ```
 
-**2. Open a pull request** that puts their username in `.github/CODEOWNERS` and in the table in `README.md`.
+**2. Open a pull request** that puts their username in `.github/CODEOWNERS` (uncomment the lines) and in the tables in `README.md` and `AGENTS.md`.
 The teammate approves it. This is also the first real test of the rule.
 
 ## Changing the rule
