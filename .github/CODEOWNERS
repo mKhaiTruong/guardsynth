@@ -1,0 +1,16 @@
+# Zone map, same as the table in README.md. The last matching line wins.
+
+# shared: core, llm, CI/CD, deployment, security
+*                                     @mKhaiTruong
+
+# add-on policy
+/src/guardsynth/policies/addon/       @mKhaiTruong
+/tests/addon/                         @mKhaiTruong
+/evals/addon/                         @mKhaiTruong
+/docs/addon/                          @mKhaiTruong
+
+# standard policy: replace TEAMMATE and uncomment (docs/shared/onboarding.md, step 2)
+# /src/guardsynth/policies/standard/  @TEAMMATE
+# /tests/standard/                    @TEAMMATE
+# /evals/standard/                    @TEAMMATE
+# /docs/standard/                     @TEAMMATE

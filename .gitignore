@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env
+# generated data holds unsafe text and gets big: never in git
+data/
+runs/
+# personal notes for Claude Code
+CLAUDE.local.md
+.claude/settings.local.json
